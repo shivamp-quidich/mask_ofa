@@ -1,0 +1,56 @@
+# Build
+build/
+cmake-build-*/
+out/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+Makefile
+*.o
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Models & media (large / local)
+*.onnx
+*.engine
+*.trt
+models/
+videos/
+*.mp4
+*.avi
+*.mkv
+*.mov
+
+# Logs & runtime
+logs/
+*.log
+imgui.ini
+
+# Local ONNX Runtime binary package (download separately)
+third_party/onnxruntime-linux-x64-gpu-*/
+
+# NVIDIA Optical Flow SDK unpack (keep README only)
+third_party/nv_optical_flow_sdk/*
+!third_party/nv_optical_flow_sdk/README.txt
+
+# Editor / IDE / OS
+.cursor/
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db

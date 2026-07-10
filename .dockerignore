@@ -1,0 +1,24 @@
+# Keep build context small and avoid shipping local artifacts.
+.git
+.venv
+venv
+build
+logs
+**/__pycache__
+**/*.pyc
+**/*.onnx
+**/*.mp4
+**/*.avi
+**/*.mkv
+**/*.mov
+*.log
+
+# ORT is downloaded inside the image; skip the local 500MB+ copy.
+third_party/onnxruntime-linux-x64-gpu-*/
+
+# Editor / IDE
+.cursor
+.vscode
+.idea
+*.swp
+*~
