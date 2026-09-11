@@ -124,6 +124,16 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         libswscale-dev \
         libgstreamer1.0-0 \
         libgstreamer-plugins-base1.0-0 \
+        # OpenCV shared-lib deps used when linking mask_ofa
+        libtbb12 \
+        libtbb-dev \
+        libopenexr25 \
+        libopenexr-dev \
+        libjpeg-turbo8 \
+        libpng16-16 \
+        libtiff5 \
+        libwebp7 \
+        libilmbase25 \
     && rm -rf /var/lib/apt/lists/*
 
 COPY --from=opencv-cuda /usr/local /usr/local
@@ -173,6 +183,13 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         libswscale5 \
         libgstreamer1.0-0 \
         libgstreamer-plugins-base1.0-0 \
+        libtbb12 \
+        libopenexr25 \
+        libilmbase25 \
+        libjpeg-turbo8 \
+        libpng16-16 \
+        libtiff5 \
+        libwebp7 \
         ca-certificates \
     && rm -rf /var/lib/apt/lists/*
 
